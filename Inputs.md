@@ -9,29 +9,29 @@
 ```python
 		mat_set_n = {
 		# parameters
-			"NAME":str(def.val.='mat_1') 			# material name def
-			"EXX":float(def.val.=1.0)			    # elasticity modulus in x direction 	{link: https://en.wikipedia.org/wiki/Young%27s_modulus}
-			"VXX":float(def.val.=1.0) 				# poisson's ratio in x direction   	{link: https://en.wikipedia.org/wiki/Poisson%27s_ratio}
-			"GXX":float(def.val.=1.0)				# shear modulus in x direction			{link: https://en.wikipedia.org/wiki/Shear_modulus}
-			"EYY":float(optional)					# elasticity modulus in y direction, to orthotropic material only 
-			"VYY":float(optional) 					# poisson's ratio in y direction, to orthotropic material only 
-			"GYY":float(optional)					# shear modulus in y direction, to orthotropic material only 
-			"RHO":float(optional) 					# density, to dynamic analysis only	{link: https://en.wikipedia.org/wiki/Density}
-			"STIF":float(optional)					# stiffness lumped, to lumped model
-			"DAMP":float(optional)					# damping lumped, to lumped model
+		        "NAME":str(def.val.='mat_1') 			# material name def
+			"EXX":float(def.val.=1.0)			# elasticity modulus in x direction 	{link: https://en.wikipedia.org/wiki/Young%27s_modulus}
+			"VXX":float(def.val.=1.0) 			# poisson's ratio in x direction   	{link: https://en.wikipedia.org/wiki/Poisson%27s_ratio}
+			"GXX":float(def.val.=1.0)			# shear modulus in x direction			{link: https://en.wikipedia.org/wiki/Shear_modulus}
+			"EYY":float(optional)				# elasticity modulus in y direction, to orthotropic material only 
+			"VYY":float(optional) 				# poisson's ratio in y direction, to orthotropic material only 
+			"GYY":float(optional)				# shear modulus in y direction, to orthotropic material only 
+			"RHO":float(optional) 				# density, to dynamic analysis only	{link: https://en.wikipedia.org/wiki/Density}
+			"STIF":float(optional)				# stiffness lumped, to lumped model
+			"DAMP":float(optional)				# damping lumped, to lumped model
 			"MAT":str(def.val.='isotropic')			# material definition
 				# options
-					'springlinear'					# spring linear lumped 
-					'springnonlin'					# spring non linear lumped
-					'isotropic'						# isotropic stress/strain material
-					'orthotropic'					# orthotropic stress/strain material
+				'springlinear'			        # spring linear lumped 
+				'springnonlin'			        # spring non linear lumped
+				'isotropic'			        # isotropic stress/strain material
+				'orthotropic'			        # orthotropic stress/strain material
 			"DEF":str(def.val.='planestress')		# material behavior
 				# options
-					'lumped' 						# lumped material
-					'axial'							# axial{rod, beams...} behavior material
-					'planestress'					# plane stress behavior
-					'planestrain'					# plane strain behavior
-					'solid'							# solid behavior material
+				'lumped' 			        # lumped material
+				'axial'					# axial{rod, beams...} behavior material
+				'planestress'				# plane stress behavior
+				'planestrain'				# plane strain behavior
+				'solid'					# solid behavior material
 
 ```
 		
