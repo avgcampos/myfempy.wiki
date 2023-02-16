@@ -44,10 +44,10 @@
 		# parameters
 			"NAME":str(def.val.='geo_1') 			# geometry name def
 			"AREACS":float(def.val.=1.0)			# area cross section
-			"INERXX":float(def.val.=1.0)			# inercia x diretion {link: https://en.wikipedia.org/wiki/List_of_moments_of_inertia}
-            "INERYY":float(def.val.=1.0)			# inercia y diretion 
-            "INERZZ":float(def.val.=1.0)			# inercia z diretion 
-            "THICKN":float(def.val.=1.0)			# thickness of plane/plate
+			"INERXX":float(def.val.=1.0)			# inertia x diretion {link: https://en.wikipedia.org/wiki/List_of_moments_of_inertia}
+                        "INERYY":float(def.val.=1.0)			# inertia y diretion 
+                        "INERZZ":float(def.val.=1.0)			# inertia z diretion 
+                        "THICKN":float(def.val.=1.0)			# thickness of plane/plate
 			"SEC":str(optional) 					# type of cross section, view list
 			"DIM":dict(optional)(def.val.={			# dimensional cross section def, view list
 				"b":float(def.val.=1.0)				# b size
@@ -80,7 +80,7 @@
 					'masspoint'						# mass concentrated applied in node/point 
 					'spring2ground'					# spring connected node to ground/fixed end
 					'damper2ground'					# damper connected node to ground/fixed end
-            "DIR":str(def.val.='node')				# type direction of force n
+                        "DIR":str(def.val.='node')				# type direction of force n
 				# options
 					# ----- OPT. WITH LOC SEEKERS 
 					'node'							# node in mesh
@@ -97,7 +97,7 @@
 					'point'							# point number in tag list
 					'edge'							# edge number in tag list
 					'surf'							# surface number in tag list
-            "LOC":dict(def.val.={					# coord. node locator of force n
+                        "LOC":dict(def.val.={					# coord. node locator of force n
 				'x':float(def.val.=1.0)				# x coord. node
 				'y':float(def.val.=1.0)				# y coord. node
 				'z':float(def.val.=0.0)})			# z coord. node
@@ -129,7 +129,7 @@
 					'ry'							# torque/moment in y dir.
 					'rz'							# torque/moment in z dir.
 					'all'							# mass concentrated applied in node/point 
-            "DIR":str(def.val.='edgex')				# type direction of force n
+                        "DIR":str(def.val.='edgex')				# type direction of force n
 				# options
 					# ----- OPT. WITH LOC SEEKERS 
 					'node'							# node in mesh
@@ -143,7 +143,7 @@
 					'point'							# point number in tag list
 					'edge'							# edge number in tag list
 					'surf'							# surface number in tag list
-            "LOC":dict(def.val.={					# coord. node locator of force n
+                        "LOC":dict(def.val.={					# coord. node locator of force n
 				'x':float(def.val.=0.0)				# x coord. node
 				'y':float(def.val.=999)				# y coord. node
 				'z':float(def.val.=0.0)})			# z coord. node
